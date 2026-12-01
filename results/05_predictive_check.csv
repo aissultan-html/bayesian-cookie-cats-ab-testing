@@ -1,0 +1,3 @@
+"group","observed","predicted_mean","lower95","upper95","p_pred_ge_observed"
+"gate_30",8502,8502.71985,8274,8734,0.502385
+"gate_40",8279,8279.60027,8052,8509,0.503335
