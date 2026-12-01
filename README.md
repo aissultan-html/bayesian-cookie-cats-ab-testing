@@ -15,3 +15,9 @@ A high probability of improvement does not imply equally strong evidence of a pr
 Shamurat Danial, Sultanbekov Nurkeldi, Aissultan Sultangaziyev, Yerzatkhan Tomiris and Zhalgaskali Elmira. Aissultan contributed data checks, posterior calculations, sensitivity and predictive-check interpretation. ChatGPT assisted with R code and editing, as disclosed in the original report.
 ## Reproduction
 Download the linked dataset, rename the CSV Group05_Data.csv and place beside the R script. Run with base R. The raw player-level dataset is not redistributed here. R execution has not been independently verified in this environment.
+
+## Key figure
+
+![Key project figure](figures/bayesian.png)
+
+The figure is from the prepared portfolio materials. See the analysis source for reproduction.
